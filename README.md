@@ -7,6 +7,42 @@ bases, advance the frontline, capture flags, and hold ground with or without you
 Everything is plain HTML/CSS/JavaScript — no build step, no bundler, no external
 assets. All audio is synthesized with the Web Audio API.
 
+## Play it
+
+[Play on web browser](https://niknah.github.io/running-fire/)
+
+
+## Controls
+
+| Key / Input | Action |
+| --- | --- |
+| `W A S D` | Move |
+| Mouse | Aim / Fire |
+| `Shift` | Sprint |
+| `R` | Reload |
+| `G` | Throw grenade |
+| `E` | Pick up / use nearby item |
+| Mouse wheel | Zoom |
+| `Esc` | Pause / resume (multiplayer pause is local) |
+| `Tab` | Hold for the multiplayer scoreboard |
+| `M` | Mute |
+
+## How the war works
+
+- The valley has seven bases. Green starts west, rust-red starts east, and the
+  middle three are neutral. In multiplayer you pick a side or let the server
+  balance you.
+- Standing in a base with a majority of your team flips it. Owned bases trickle
+  in reinforcements; the frontline base spawns faster.
+- Capture every enemy base to win. In single-player, losing every base ends the
+  operation; in multiplayer the server starts a fresh round after a short
+  intermission.
+- You respawn at your team's front-most owned base after a short delay, so the
+  fight keeps moving without you.
+- Enemy skill scales with the threat level chosen on the menu
+  (Recruit / Veteran / Elite).
+
+
 ## Run it
 
 ### Single-player (static hosting)
@@ -48,36 +84,6 @@ multiplayer mode explicitly (useful when the client is hosted elsewhere).
   side takes the whole valley.
 - Static hosts keep single-player as the default. The Node server defaults its
   root URL to multiplayer.
-
-## Controls
-
-| Key / Input | Action |
-| --- | --- |
-| `W A S D` | Move |
-| Mouse | Aim / Fire |
-| `Shift` | Sprint |
-| `R` | Reload |
-| `G` | Throw grenade |
-| `E` | Pick up / use nearby item |
-| Mouse wheel | Zoom |
-| `Esc` | Pause / resume (multiplayer pause is local) |
-| `Tab` | Hold for the multiplayer scoreboard |
-| `M` | Mute |
-
-## How the war works
-
-- The valley has seven bases. Green starts west, rust-red starts east, and the
-  middle three are neutral. In multiplayer you pick a side or let the server
-  balance you.
-- Standing in a base with a majority of your team flips it. Owned bases trickle
-  in reinforcements; the frontline base spawns faster.
-- Capture every enemy base to win. In single-player, losing every base ends the
-  operation; in multiplayer the server starts a fresh round after a short
-  intermission.
-- You respawn at your team's front-most owned base after a short delay, so the
-  fight keeps moving without you.
-- Enemy skill scales with the threat level chosen on the menu
-  (Recruit / Veteran / Elite).
 
 ## Project layout
 
