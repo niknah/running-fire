@@ -1,0 +1,12 @@
+{
+  "name": "running-fire",
+  "version": "2.0.0",
+  "description": "Top-down tactical war game with single-player and authoritative multiplayer modes",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.23.2"
+  }
+}
